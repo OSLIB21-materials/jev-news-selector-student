@@ -3,9 +3,9 @@ Program Name: jev-news-selector CHANGELOG
 Language: Markdown
 Function: jev-news-selectorの変更履歴正本
 Created: 2026-10-06
-Last Updated: 2026-11-10
+Last Updated: 2026-12-12
 Author: Takashi Oikawa
-AI: Cursor
+AI: Cursor Grok 4.7
 Memo: Runtime /CHANGELOG.md。推測履歴を記載しない。Runtime側に CHANGELOG_TEMPLATE.md は作成しない
 -->
 
@@ -17,10 +17,10 @@ Memo: Runtime /CHANGELOG.md。推測履歴を記載しない。Runtime側に CHA
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | CHANGELOG-001 |
-| Version（バージョン） | 0.1 |
+| Version（バージョン） | 0.2 |
 | Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-10-06 |
-| Last Updated（最終更新日） | 2026-11-10 |
+| Last Updated（最終更新日） | 2026-12-12 |
 | Owner（管理者） | Takashi Oikawa |
 | Related Documents（関連文書） | [CONSTITUTION.md](./CONSTITUTION.md) / [AGENTS.md](./AGENTS.md) / [README.md](./README.md) / [docs/design/README.md](./docs/design/README.md) |
 
@@ -62,6 +62,7 @@ Git 履歴は差分確認の補助として利用する。CHANGELOG の代替と
 
 | Version（バージョン） | Date（日付） | Document（文書） | Category（分類） | Changes（変更内容） | Author（作成者） |
 |---|---|---|---|---|---|
+| 0.2 | 2026-12-12 | `AGENTS.md` | Changed | Ownerの明示により、直下 AGENTS.md を中央原本 AGENTS_SOURCE.md 1.11 Draft（blob 6f468ca7e4a132cf07f61306ca9954305090a3a9）へ同一内容で統一した。旧User表記と体裁差はこのファイルだけを対象とした。他文書のUser表記は維持した。 | Cursor |
 | 0.1 | 2026-11-10 | `project-notes/CURRENT.md` / `CHANGELOG.md` | Changed | Userの指示により整合性整理（C-1〜C-5）を`b0c7186`にCommitし、GitHub `main`へPush。状態記録を実測に合わせて更新。設計承認・実装・Jev API実呼出しなし | Takashi Oikawa |
 | 0.1 | 2026-11-10 | `docs/design/02_REQUIREMENTS_DEFINITION.md` / `docs/design/03_DATA_AND_SECURITY_DESIGN.md` / `docs/design/04_UI_AND_FLOW_DESIGN.md` / `docs/design/06_OPERATION_AND_HANDOFF.md` / `docs/design/README.md` / `project-notes/CURRENT.md` / `CHANGELOG.md` | Changed | User承認済みの変更予定一覧（C-1〜C-5）に基づき設計文書の整合性整理を実施。CURRENT内の古い状態記述の更新、03と設計Indexへの初回CLI接続試験の参照の追随、APIキーの扱いの時期表現の統一（初回試験前に配置・認証方法を確認し、恒常的な保存方式は実装段階で決定）、04 SC-004・§7への `jev_*` 更新項目の明記、02 §5.1.6への接続方式（TypeSafe直接・公式Python SDKは05 §6が正本）の参照追加。仕様の意味変更・分類変更・新規ID採番なし。Version 0.1 / Draft を維持。設計承認・実装・Commit・Pushなし（Userの実差分レビュー待ち） | Takashi Oikawa |
 | 0.1 | 2026-10-24 | `project-notes/CURRENT.md` / `CHANGELOG.md` | Changed | Userの指示により設計統合の6文書を`368f107`にCommitし、先行する`f758160`とともにGitHub `main`へPush。GitHub上の反映を確認し、指定作業Cloneと`~/Dev/jev-news-selector`を早送り同期した。状態記録を実測に合わせて更新。設計承認・実装・Jev API実呼出しなし | Takashi Oikawa |
